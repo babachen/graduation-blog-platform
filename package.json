@@ -1,0 +1,14 @@
+{
+  "name": "graduation-blog-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blog Platform Spring Boot + Vue (Showcase) — educational showcase for bysj.site",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/babachen/graduation-blog-platform.git"
+  },
+  "homepage": "https://github.com/babachen/graduation-blog-platform#readme",
+  "bugs": { "url": "https://github.com/babachen/graduation-blog-platform/issues" },
+  "keywords": ["graduation-project", "spring-boot", "vue", "showcase", "bysj"]
+}
