@@ -1,64 +1,44 @@
-# Blog Platform Spring Boot + Vue (Showcase)
+# 博客系统 Spring Boot + Vue（展示版）
 
-![cover](./docs/cover.svg)
+**关键词**：博客系统、CMS、文章管理、Spring Boot、Vue3、毕业设计
 
+> **展示仓库**：部分示例代码 + 架构说明。不是完整交付包。
 
-博客系统 Spring Boot + Vue（展示版）
+---
 
-> **Showcase repository** — partial educational code + architecture notes.  
-> Not a full production dump. No student thesis files, no real secrets.
+## 相关链接（优先看这里）
 
-## Tech stack
+| 说明 | 链接 |
+|------|------|
+| 计算机毕设定制官网 · 毕设无忧 | https://www.bysj.site |
+| 课题工坊 · 项目列表 | https://app.bysj.site/?page=products |
+| 开源展示清单 | https://github.com/babachen/bysj-open-source-catalog |
+| 博客 · 选题落地指南 | https://www.bysj.site/blog/p/computer-science-graduation-project-guide |
+| 博客 · 开题报告写法 | https://www.bysj.site/blog/p/how-to-write-proposal |
+| 博客专栏 | https://www.bysj.site/blog/ |
 
-Spring Boot + Vue3 + MySQL
+**说明**：本仓库为教学展示，**不是完整交付源码**。完整项目请看官网/工坊。
 
-## Features (product scope)
+---
+
+## 项目简介
+
+博客 / 内容管理系统展示版，覆盖文章发布、分类标签、评论审核与权限上传等（完整版以交付为准）。
+
+## 主要功能
 
 - 文章发布与状态管理
 - 分类 / 标签 / 搜索
 - 评论与后台审核
 - 用户权限与上传（完整版）
 
-## What's in this repo
+## 技术栈
 
-| Path | Content |
-|------|---------|
-| `docs/ARCHITECTURE.md` | Module diagram & boundaries |
-| `samples/` | Small, self-contained excerpts |
-| `LICENSE` | MIT |
+Spring Boot + Vue3 + MySQL
 
-Included samples: samples/java/.../PublicArticleController.java, ArticleService.java, Result.java, samples/sql/schema-fragment.sql, samples/vue/ArticleList.vue
+## 本仓内容
 
-## Quick read path
-
-1. Read `docs/ARCHITECTURE.md`
-2. Skim `samples/sql/schema-fragment.sql`
-3. Read one Controller + Service pair under `samples/java`
-4. Optional: Vue snippet under `samples/vue`
-
-## Disclaimer
-
-- Code here is **rewritten for open source teaching**, not a byte-for-byte export of any client delivery.
-- Do **not** expect `mvn spring-boot:run` to boot a full system from this repo alone.
-- For a complete runnable graduation project (code + docs + deploy help), see the links below.
-
-
-## Related / 相关链接
-
-- 计算机毕设定制官网：**[毕设无忧](https://www.bysj.site)**  
-- 在线课题工坊 / 项目成品展示：**[课题工坊 · 项目列表](https://app.bysj.site/?page=products)**  
-- 更多开源展示清单：https://github.com/babachen/bysj-open-source-catalog  
-
-> 本仓库为**教学展示 / 架构样例**，仅包含部分模块说明与示例代码，**不是**完整交付源码。  
-> 完整可运行项目、论文与部署辅导请通过官网或课题工坊了解。
-
-
-## 相关博客介绍（来自官网）
-
-- 选题方法可参考：[计算机毕业设计选题与落地指南](https://www.bysj.site/blog/p/computer-science-graduation-project-guide)（catalog 内副本：[同步文](https://github.com/babachen/bysj-open-source-catalog/blob/main/blog/computer-science-graduation-project-guide.md)）
-- 开题结构可参考：[如何准备开题报告](https://www.bysj.site/blog/p/how-to-write-proposal)
-
-更多文章：https://www.bysj.site/blog/
+见 `docs/` 与 `samples/`。
 
 ## License
 
